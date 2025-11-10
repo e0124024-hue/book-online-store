@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+.env
+client/dist/
+/server/node_modules/
+/client/node_modules/
+.DS_Store
+.vscode/
+npm-debug.log
+yarn-error.log
+package-lock.json
+logs/
+*.log
+.idea/
+Thumbs.db
+~$*
